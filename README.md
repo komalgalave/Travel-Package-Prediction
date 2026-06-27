@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # 🌍 Travel Wellness Package Prediction System
 
 A comprehensive Streamlit web application that predicts whether customers will purchase travel wellness packages using machine learning. The application includes exploratory data analysis (EDA), predictive modeling, and an interactive user interface.
@@ -346,4 +345,4 @@ This project demonstrates:
 =======
 # Welcome-to-the-Travel-Wellness-Package-Prediction-System
 Travel Wellness Package Prediction System is a machine learning-based solution that predicts customer preferences for wellness-focused travel packages. It analyzes demographics, travel history, and wellness interests to deliver personalized recommendations, optimize marketing, and boost customer engagement.
->>>>>>> 53a72929be7101de2fdfba7c8ece62a52aa738f0
+
